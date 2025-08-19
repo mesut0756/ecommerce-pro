@@ -1,0 +1,38 @@
+.popular {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    margin-top: 20vh;
+    height: 100vh;
+}
+
+.popular-item {
+    margin-top: 50px;
+    display: flex;
+    justify-content: center; /* Centers items horizontally */
+    align-items: center;     /* Centers vertically within the row */
+    gap: 20px;               
+}
+
+
+.popular h1{
+    display: flex;
+    color: black;
+    font-size: 50px;
+    font-weight: 600;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+}
+
+.popular hr{
+    background: rgb(26, 24, 24);
+    height: 3px;
+    
+    width: 200px;
+}
+
+.popular-item img{
+    height: 270px;
+    width: 220px;
+}
